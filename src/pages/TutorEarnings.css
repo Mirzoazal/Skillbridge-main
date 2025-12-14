@@ -1,0 +1,119 @@
+.earnings-container {
+  min-height: 100vh;
+  background: #f8fafc;
+  padding: 100px 20px 80px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.earnings-header {
+  max-width: 1000px;
+  margin: 0 auto 60px;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.earnings-title {
+  font-size: 42px;
+  font-weight: 800;
+  margin: 0 0 16px;
+  color: #1e293b;
+}
+
+.earnings-subtitle {
+  font-size: 18px;
+  color: #64748b;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.stats-overview {
+  max-width: 1000px;
+  margin: 0 auto 60px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 24px;
+}
+
+.stat-card {
+  background: white;
+  border-radius: 20px;
+  padding: 32px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+  border: 1px solid #e2e8f0;
+}
+
+.stat-card.highlight {
+  border-left: 5px solid #10b981;
+}
+
+.stat-card h3 {
+  font-size: 16px;
+  color: #64748b;
+  margin: 0 0 16px;
+  font-weight: 600;
+}
+
+.stat-big {
+  font-size: 48px;
+  font-weight: 800;
+  color: #7c3aed;
+  margin: 8px 0;
+}
+
+.stat-note {
+  font-size: 14px;
+  color: #94a3b8;
+  margin: 8px 0 0;
+}
+
+.activity-section {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.activity-table {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+  border: 1px solid #e2e8f0;
+}
+
+.activity-row {
+  display: grid;
+  grid-template-columns: 120px 1fr 120px;
+  padding: 20px 32px;
+  border-bottom: 1px solid #f1f5f9;
+  align-items: center;
+}
+
+.activity-row:last-child {
+  border-bottom: none;
+}
+
+.activity-date {
+  color: #64748b;
+  font-weight: 500;
+}
+
+.activity-details {
+  color: #1e293b;
+}
+
+.activity-credits {
+  text-align: right;
+  font-weight: 700;
+  color: #10b981;
+}
+
+@media (max-width: 768px) {
+  .stats-overview {
+    grid-template-columns: 1fr;
+  }
+  .activity-row {
+    grid-template-columns: 100px 1fr 100px;
+    padding: 16px 20px;
+  }
+}

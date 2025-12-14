@@ -1,0 +1,258 @@
+.dashboard-container {
+  min-height: 100vh;
+  background: #f8fafc;
+  padding: 100px 20px 80px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.welcome-section {
+  max-width: 1000px;
+  margin: 0 auto 80px;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.welcome-title {
+  font-size: 48px;
+  font-weight: 800;
+  margin: 0 0 16px;
+  background: linear-gradient(90deg, #4c1d95, #7c3aed);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.user-name {
+  background: linear-gradient(90deg, #7c3aed, #ec4899);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.welcome-subtitle {
+  font-size: 20px;
+  color: #64748b;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.section-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0 0 32px;
+  color: #1e293b;
+  text-align: center;
+}
+
+.quick-actions,
+.upcoming-sessions,
+.learning-tips,
+.cta-section {
+  max-width: 1200px;
+  margin: 0 auto 80px;
+}
+
+.actions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 28px;
+}
+
+.action-card {
+  background: white;
+  padding: 40px 32px;
+  border-radius: 24px;
+  text-decoration: none;
+  color: #1e293b;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e2e8f0;
+  transition: all 0.4s ease;
+}
+
+.action-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+  border-color: #7c3aed;
+}
+
+.action-card h3 {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0 0 12px;
+  color: #1e293b;
+}
+
+.action-card p {
+  font-size: 16px;
+  color: #64748b;
+  margin: 0;
+  line-height: 1.6;
+}
+
+
+.sessions-card {
+  background: white;
+  border-radius: 24px;
+  padding: 40px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e2e8f0;
+}
+
+.sessions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.session-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.session-item:last-child {
+  border-bottom: none;
+}
+
+.session-dot {
+  width: 12px;
+  height: 12px;
+  background: #7c3aed;
+  border-radius: 50%;
+  box-shadow: 0 0 20px rgba(124, 58, 237, 0.4);
+  flex-shrink: 0;
+}
+
+.session-time {
+  font-size: 15px;
+  color: #94a3b8;
+  margin-top: 4px;
+}
+
+.empty-text {
+  color: #94a3b8;
+  font-style: italic;
+  text-align: center;
+  padding: 40px 0;
+  font-size: 18px;
+}
+
+/* Learning Tips */
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.tip-card {
+  background: white;
+  border-radius: 24px;
+  padding: 40px 24px;
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e2e8f0;
+}
+
+.tip-number {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #7c3aed, #ec4899);
+  color: white;
+  font-size: 28px;
+  font-weight: 800;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 24px;
+  box-shadow: 0 10px 30px rgba(124, 58, 237, 0.3);
+}
+
+.tip-card p {
+  font-size: 16px;
+  color: #475569;
+  margin: 0;
+  line-height: 1.6;
+}
+
+
+.cta-section {
+  margin-bottom: 0;
+}
+
+.cta-card {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 60px 40px;
+  background: linear-gradient(135deg, #7c3aed, #ec4899);
+  color: white;
+  border-radius: 24px;
+  box-shadow: 0 20px 50px rgba(124, 58, 237, 0.2);
+}
+
+.cta-card h2 {
+  font-size: 36px;
+  margin: 0 0 16px;
+  font-weight: 800;
+}
+
+.cta-card p {
+  font-size: 18px;
+  opacity: 0.95;
+  margin: 0 0 32px;
+  line-height: 1.6;
+}
+
+.cta-button {
+  display: inline-block;
+  background: white;
+  color: #7c3aed;
+  padding: 16px 40px;
+  border-radius: 50px;
+  font-size: 18px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+
+@media (max-width: 768px) {
+  .welcome-title {
+    font-size: 38px;
+  }
+  .section-title {
+    font-size: 28px;
+  }
+  .actions-grid {
+    grid-template-columns: 1fr;
+  }
+  .cta-card h2 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .dashboard-container {
+    padding: 100px 16px 60px;
+  }
+  .welcome-title {
+    font-size: 32px;
+  }
+  .action-card {
+    padding: 32px 24px;
+  }
+  .sessions-card,
+  .tip-card,
+  .cta-card {
+    padding: 32px 24px;
+  }
+}

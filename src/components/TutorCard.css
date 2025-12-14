@@ -1,0 +1,31 @@
+.tutor-card {
+  border: 1px solid #E5E7EB; 
+  border-radius: 10px;
+  padding: 20px;
+  margin: 15px;
+  width: 220px;
+  background-color: #FFFFFF;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tutor-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+.tutor-card button {
+  margin-top: 15px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  background-color: #14B8A6; /* Teal */
+  color: white;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.tutor-card button:hover {
+  background-color: #0F766E; /* Darker teal */
+}
